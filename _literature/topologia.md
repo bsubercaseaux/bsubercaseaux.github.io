@@ -1,5 +1,7 @@
 ---
 layout: post
+sitemap: false
+noindex: true
 title: Topología Corporal II
 ---
 
