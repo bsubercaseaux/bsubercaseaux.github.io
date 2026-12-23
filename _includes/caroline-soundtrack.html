@@ -1,0 +1,26 @@
+{% assign spanish = false %}
+{% if include.lang == "es" %}{% assign spanish = true %}{% endif %}
+<details class="story-soundtrack" lang="{{ include.lang }}" open>
+  <summary>
+    <span class="soundtrack-label">♫ {% if spanish %}Una canción para el vuelo{% else %}A soundtrack for the flight{% endif %}</span>
+    <span class="soundtrack-close"><span class="sr-only">{% if spanish %}Cerrar reproductor{% else %}Close player{% endif %}</span><span aria-hidden="true">×</span></span>
+  </summary>
+  <div class="soundtrack-note">
+    {% if spanish %}Para una experiencia completa, te recomiendo poner esta canción de fondo:{% else %}Recommended background song for the full experience:{% endif %}
+  </div>
+  <iframe title="Arthur Gunn – Caroline (Acoustic) · YouTube" loading="lazy"
+          src="https://www.youtube-nocookie.com/embed/Je039LChqDc?playsinline=1"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+</details>
+<script>
+  (() => {
+    const panel = document.currentScript.previousElementSibling;
+    const player = panel.querySelector('iframe');
+    // A hidden iframe can keep playing. Unload it when the reader closes the panel.
+    panel.addEventListener('toggle', () => {
+      if (!panel.open) player.remove();
+      else if (!player.isConnected) panel.append(player);
+    });
+  })();
+</script>

@@ -224,6 +224,120 @@ figcaption,
   line-height: 1.45;
 }
 
+// Let the player stick below the navigation while the story scrolls.
+.post.center-rectangle:has(.story-soundtrack[open]) {
+  overflow: visible;
+}
+
+.story-soundtrack {
+  max-width: 49rem;
+  margin: 0 0 1rem;
+  font-size: var(--type-small);
+  text-align: center;
+
+  summary {
+    list-style: none;
+    cursor: pointer;
+    line-height: 2.75rem;
+  }
+
+  &:not([open]) .soundtrack-close,
+  &[open] .soundtrack-label {
+    display: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .soundtrack-label {
+    color: var(--red);
+    font-style: italic;
+  }
+
+  .soundtrack-close span {
+    color: var(--muted);
+    font-size: 1.6rem;
+  }
+
+  summary:hover span {
+    color: var(--global-hover-color);
+  }
+
+  .soundtrack-note {
+    padding: 0.5rem 2.5rem 0.6rem 0;
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+
+  &[open] {
+    position: sticky;
+    top: calc(4rem + 2px);
+    z-index: 2;
+    padding-bottom: 0.75rem;
+    background: var(--paper);
+    text-align: left;
+
+    summary {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 2.5rem;
+      text-align: center;
+    }
+  }
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 200px;
+    border: 0;
+  }
+
+  @media (min-width: 768px) {
+    &[open] {
+      top: calc(4.25rem + 2px);
+    }
+  }
+
+  @media (min-width: 960px) {
+    &[open] {
+      float: right;
+      width: 22rem;
+      margin: 0;
+    }
+
+    &[open] ~ p,
+    &[open] ~ .story-painting {
+      max-width: calc(100% - 24rem);
+    }
+  }
+
+  @media (max-width: 959px) and (max-height: 34rem) {
+    &[open] {
+      position: relative;
+      top: auto;
+    }
+  }
+}
+
+.story-painting {
+  max-width: 49rem;
+  margin: 2.4rem 0 0;
+  scroll-margin-top: 10rem;
+  text-align: center;
+
+  img {
+    display: block;
+    width: min(100%, 24rem);
+    margin: 0 auto 0.6rem;
+  }
+
+  figcaption {
+    font-family: inherit;
+  }
+}
+
 blockquote {
   padding: 1rem 1.25rem;
   margin: 2rem 0;
@@ -1040,12 +1154,12 @@ blockquote {
   font-size: var(--type-small);
 }
 
-details {
+details:not(.story-soundtrack) {
   padding: 1rem 0;
   border-bottom: 1px solid var(--ink);
 }
 
-details summary {
+details:not(.story-soundtrack) summary {
   cursor: pointer;
   font-size: clamp(1.6rem, 5vw, 2.4rem) !important;
   font-weight: 700;

@@ -7,6 +7,8 @@ title: Sweet Caroline
 
 ![Five swallows fly from Caroline’s gaze toward the sunrise beyond the airplane window.]({{ '/assets/img/sweet-caroline-dawn.webp' | relative_url }}){: width="1774" height="887" style="display: block; width: 100%;"}
 
+{% include caroline-soundtrack.html lang="en" %}
+
 Have you ever had sex on a plane? I have not.
 
 Have you ever thought about having sex on a plane? I had not.
@@ -89,4 +91,10 @@ _To believe they never would_
 
 To believe they never will.
 
-
+<figure class="story-painting" id="the-kiss">
+  <img src="{{ '/assets/img/munch-the-kiss-1897.webp' | relative_url }}" width="960" height="1168" loading="lazy" alt="Two figures kiss beside a curtained window, their faces merging into one." />
+  <figcaption>
+    Edvard Munch, <a href="https://www.munch.no/en/object/MM.M.00059"><em>The Kiss</em></a> (1897).<br />
+    Photo © <a href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Kiss_-_MM.M.00059_-_Munch_Museum.jpg">Munchmuseet</a>
+  </figcaption>
+</figure>
