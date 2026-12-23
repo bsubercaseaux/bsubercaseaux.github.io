@@ -136,6 +136,28 @@
   <article class="post-content">
     <p><img src="/assets/img/sweet-caroline-dawn.webp" alt="Five swallows fly from Caroline’s gaze toward the sunrise beyond the airplane window." width="1774" height="887" style="display: block; width: 100%;"></p>
 
+<details class="story-soundtrack" lang="en" open="">
+  <summary>
+    <span class="soundtrack-label">♫ A soundtrack for the flight</span>
+    <span class="soundtrack-close"><span class="sr-only">Close player</span><span aria-hidden="true">×</span></span>
+  </summary>
+  <div class="soundtrack-note">
+    Recommended background song for the full experience:
+  </div>
+  <iframe title="Arthur Gunn – Caroline (Acoustic) · YouTube" loading="lazy" src="https://www.youtube-nocookie.com/embed/Je039LChqDc?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen=""></iframe>
+</details>
+<script>
+  (() => {
+    const panel = document.currentScript.previousElementSibling;
+    const player = panel.querySelector('iframe');
+    // A hidden iframe can keep playing. Unload it when the reader closes the panel.
+    panel.addEventListener('toggle', () => {
+      if (!panel.open) player.remove();
+      else if (!player.isConnected) panel.append(player);
+    });
+  })();
+</script>
+
 <p>Have you ever had sex on a plane? I have not.</p>
 
 <p>Have you ever thought about having sex on a plane? I had not.</p>
@@ -218,6 +240,13 @@
 
 <p>To believe they never will.</p>
 
+<figure class="story-painting" id="the-kiss">
+  <img src="/assets/img/munch-the-kiss-1897.webp" width="960" height="1168" loading="lazy" alt="Two figures kiss beside a curtained window, their faces merging into one.">
+  <figcaption>
+    Edvard Munch, <a href="https://www.munch.no/en/object/MM.M.00059" target="_blank" rel="noopener noreferrer"><em>The Kiss</em></a> (1897).<br>
+    Photo © <a href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Kiss_-_MM.M.00059_-_Munch_Museum.jpg" target="_blank" rel="noopener noreferrer">Munchmuseet</a>
+  </figcaption>
+</figure>
 
   </article>
 

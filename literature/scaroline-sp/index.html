@@ -136,6 +136,28 @@
   <article class="post-content">
     <p><img src="/assets/img/sweet-caroline-dawn.webp" alt="Cinco golondrinas salen de la mirada de Caroline y vuelan hacia el amanecer al otro lado de la ventanilla del avión." width="1774" height="887" style="display: block; width: 100%;"></p>
 
+<details class="story-soundtrack" lang="es" open="">
+  <summary>
+    <span class="soundtrack-label">♫ Una canción para el vuelo</span>
+    <span class="soundtrack-close"><span class="sr-only">Cerrar reproductor</span><span aria-hidden="true">×</span></span>
+  </summary>
+  <div class="soundtrack-note">
+    Para una experiencia completa, te recomiendo poner esta canción de fondo:
+  </div>
+  <iframe title="Arthur Gunn – Caroline (Acoustic) · YouTube" loading="lazy" src="https://www.youtube-nocookie.com/embed/Je039LChqDc?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowfullscreen=""></iframe>
+</details>
+<script>
+  (() => {
+    const panel = document.currentScript.previousElementSibling;
+    const player = panel.querySelector('iframe');
+    // A hidden iframe can keep playing. Unload it when the reader closes the panel.
+    panel.addEventListener('toggle', () => {
+      if (!panel.open) player.remove();
+      else if (!player.isConnected) panel.append(player);
+    });
+  })();
+</script>
+
 <p>Has tenido alguna vez sexo en un avión? Yo no.</p>
 
 <p>Has pensado alguna vez en tener sexo en un avión? La verdad es que yo nunca lo había pensado.</p>
@@ -218,6 +240,13 @@
 
 <p>To believe they never will.</p>
 
+<figure class="story-painting" id="the-kiss">
+  <img src="/assets/img/munch-the-kiss-1897.webp" width="960" height="1168" loading="lazy" alt="Dos figuras se besan junto a una ventana con cortinas y sus rostros se funden en uno.">
+  <figcaption>
+    Edvard Munch, <a href="https://www.munch.no/en/object/MM.M.00059" target="_blank" rel="noopener noreferrer"><em>El beso</em></a> (1897).<br>
+    Foto © <a href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Kiss_-_MM.M.00059_-_Munch_Museum.jpg" target="_blank" rel="noopener noreferrer">Munchmuseet</a>
+  </figcaption>
+</figure>
 
   </article>
 
