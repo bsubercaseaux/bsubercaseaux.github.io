@@ -5,7 +5,7 @@ noindex: true
 title: Sweet Caroline
 ---
 
-![Sweet Caroline](/assets/img/scaroline.png){: style="display:block; margin-left: auto; margin-right: auto; width: 80%;"}
+![Five swallows fly from Caroline’s gaze toward the sunrise beyond the airplane window.]({{ '/assets/img/sweet-caroline-dawn.webp' | relative_url }}){: width="1774" height="887" style="display: block; width: 100%;"}
 
 Have you ever had sex on a plane? I have not.
 

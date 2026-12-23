@@ -5,7 +5,7 @@ noindex: true
 title: Sweet Caroline
 ---
 
-![Sweet Caroline](/assets/img/scaroline.png){: style="display:block; margin-left: auto; margin-right: auto; width: 80%;"}
+![Cinco golondrinas salen de la mirada de Caroline y vuelan hacia el amanecer al otro lado de la ventanilla del avión.]({{ '/assets/img/sweet-caroline-dawn.webp' | relative_url }}){: width="1774" height="887" style="display: block; width: 100%;"}
 
 Has tenido alguna vez sexo en un avión? Yo no.
 
